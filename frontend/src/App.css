@@ -1,0 +1,18 @@
+
+.App { text-align: left; }
+
+.hero { padding: 3rem 0; background: linear-gradient(90deg,#ffffff,#f7fbff); border-bottom:1px solid #eee }
+
+@keyframes App-logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

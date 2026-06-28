@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "post-1",
+    "title": "Understanding Cloud Computing",
+    "content": "Cloud computing allows users to access computing resources such as storage, servers, and databases over the internet without managing physical hardware.",
+    "category": "Technology",
+    "author": "Keera",
+    "image": "https://example.com/images/cloud-computing.jpg"
+  },
+  {
+    "_id": "post-2",
+    "title": "Learn JavaScript in 30 Days",
+    "content": "JavaScript is one of the most popular programming languages for web development. Practice variables, functions, arrays, objects, DOM manipulation, and APIs every day.",
+    "category": "Programming",
+    "author": "Keera",
+    "image": "https://example.com/images/javascript.jpg"
+  },
+  {
+    "_id": "post-3",
+    "title": "Top 10 Healthy Foods",
+    "content": "Healthy foods like spinach, oats, fruits, eggs, nuts, yogurt, salmon, beans, sweet potatoes, and broccoli provide essential nutrients for a balanced lifestyle.",
+    "category": "Health",
+    "author": "Keera",
+    "image": "https://example.com/images/healthy-foods.jpg"
+  },
+  {
+    "_id": "post-4",
+    "title": "Best Budget Travel Destinations",
+    "content": "Traveling on a budget is easier with destinations that offer affordable accommodation, local transportation, and delicious food at reasonable prices.",
+    "category": "Travel",
+    "author": "Keera",
+    "image": "https://example.com/images/budget-travel.jpg"
+  },
+  {
+    "_id": "post-5",
+    "title": "How to Save Money Every Month",
+    "content": "Create a monthly budget, avoid unnecessary spending, automate savings, and invest regularly to achieve long-term financial goals.",
+    "category": "Finance",
+    "author": "Keera",
+    "image": "https://example.com/images/save-money.jpg"
+  },
+  {
+    "_id": "post-6",
+    "title": "The Future of Artificial Intelligence",
+    "content": "Artificial Intelligence is transforming industries through automation, intelligent assistants, healthcare innovations, and personalized user experiences.",
+    "category": "Artificial Intelligence",
+    "author": "Keera",
+    "image": "https://example.com/images/future-ai.jpg"
+  },
+  {
+    "_id": "post-7",
+    "title": "Top Productivity Tips for Students",
+    "content": "Use a planner, set daily goals, eliminate distractions, study in focused sessions, and review notes consistently for better academic performance.",
+    "category": "Career",
+    "author": "Keera",
+    "image": "https://example.com/images/productivity.jpg"
+  },
+  {
+    "_id": "post-8",
+    "title": "Why Reading Books is Important",
+    "content": "Reading improves vocabulary, enhances imagination, develops critical thinking, and expands knowledge across different subjects.",
+    "category": "Lifestyle",
+    "author": "Keera",
+    "image": "https://example.com/images/books.jpg"
+  },
+  {
+    "_id": "post-9",
+    "title": "Beginner's Guide to Fitness",
+    "content": "Start with simple exercises like walking, stretching, bodyweight workouts, and maintain a balanced diet to build long-term fitness habits.",
+    "category": "Health",
+    "author": "Keera",
+    "image": "https://example.com/images/fitness.jpg"
+  },
+  {
+    "_id": "post-10",
+    "title": "Introduction to Cyber Security",
+    "content": "Cyber security protects computers, networks, and personal data from unauthorized access, malware, phishing attacks, and other online threats.",
+    "category": "Cyber Security",
+    "author": "Keera",
+    "image": "https://example.com/images/cyber-security.jpg"
+  }
+]

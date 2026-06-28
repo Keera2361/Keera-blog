@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Artificial Intelligence",
+    "slug": "artificial-intelligence",
+    "description": "Explore machine learning, deep learning, generative AI, automation, and real-world AI applications."
+  },
+  {
+    "name": "Cyber Security",
+    "slug": "cyber-security",
+    "description": "Learn about online safety, ethical hacking, network security, data protection, and cyber threats."
+  },
+  {
+    "name": "DevOps",
+    "slug": "devops",
+    "description": "Discover DevOps practices, Docker, Kubernetes, CI/CD pipelines, cloud deployment, and automation tools."
+  },
+  {
+    "name": "Career",
+    "slug": "career",
+    "description": "Find career advice, interview preparation, resume tips, workplace skills, and professional development guides."
+  },
+  {
+    "name": "Lifestyle",
+    "slug": "lifestyle",
+    "description": "Read about productivity, personal growth, daily habits, motivation, work-life balance, and modern living."
+  },
+  {
+    "name": "Technology",
+    "slug": "technology",
+    "description": "Explore the latest trends, innovations, gadgets, software development, and emerging technologies shaping the future."
+  },
+  {
+    "name": "Health",
+    "slug": "health",
+    "description": "Discover articles about fitness, nutrition, mental wellness, healthy living, and medical advancements."
+  },
+  {
+    "name": "Travel",
+    "slug": "travel",
+    "description": "Find travel guides, destination recommendations, budget travel tips, and unforgettable adventure experiences."
+  },
+  {
+    "name": "Finance",
+    "slug": "finance",
+    "description": "Learn about personal finance, investing, saving money, stock markets, budgeting, and wealth management."
+  },
+  {
+    "name": "Programming",
+    "slug": "programming",
+    "description": "Read tutorials, coding tips, programming languages, algorithms, web development, and software engineering concepts."
+  }
+]
