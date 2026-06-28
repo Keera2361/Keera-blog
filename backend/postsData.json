@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Understanding Cloud Computing",
+    "content": "Cloud computing allows users to access computing resources such as storage, servers, and databases over the internet without managing physical hardware.",
+    "category": "Technology",
+    "author": "Keera",
+    "image": "https://example.com/images/cloud-computing.jpg"
+  },
+  {
+    "title": "Learn JavaScript in 30 Days",
+    "content": "JavaScript is one of the most popular programming languages for web development. Practice variables, functions, arrays, objects, DOM manipulation, and APIs every day.",
+    "category": "Programming",
+    "author": "Keera",
+    "image": "https://example.com/images/javascript.jpg"
+  },
+  {
+    "title": "Top 10 Healthy Foods",
+    "content": "Healthy foods like spinach, oats, fruits, eggs, nuts, yogurt, salmon, beans, sweet potatoes, and broccoli provide essential nutrients for a balanced lifestyle.",
+    "category": "Health",
+    "author": "Keera",
+    "image": "https://example.com/images/healthy-foods.jpg"
+  },
+  {
+    "title": "Best Budget Travel Destinations",
+    "content": "Traveling on a budget is easier with destinations that offer affordable accommodation, local transportation, and delicious food at reasonable prices.",
+    "category": "Travel",
+    "author": "Keera",
+    "image": "https://example.com/images/budget-travel.jpg"
+  },
+  {
+    "title": "How to Save Money Every Month",
+    "content": "Create a monthly budget, avoid unnecessary spending, automate savings, and invest regularly to achieve long-term financial goals.",
+    "category": "Finance",
+    "author": "Keera",
+    "image": "https://example.com/images/save-money.jpg"
+  },
+  {
+    "title": "The Future of Artificial Intelligence",
+    "content": "Artificial Intelligence is transforming industries through automation, intelligent assistants, healthcare innovations, and personalized user experiences.",
+    "category": "Artificial Intelligence",
+    "author": "Keera",
+    "image": "https://example.com/images/future-ai.jpg"
+  },
+  {
+    "title": "Top Productivity Tips for Students",
+    "content": "Use a planner, set daily goals, eliminate distractions, study in focused sessions, and review notes consistently for better academic performance.",
+    "category": "Education",
+    "author": "Keera",
+    "image": "https://example.com/images/productivity.jpg"
+  },
+  {
+    "title": "Why Reading Books is Important",
+    "content": "Reading improves vocabulary, enhances imagination, develops critical thinking, and expands knowledge across different subjects.",
+    "category": "Lifestyle",
+    "author": "Keera",
+    "image": "https://example.com/images/books.jpg"
+  },
+  {
+    "title": "Beginner's Guide to Fitness",
+    "content": "Start with simple exercises like walking, stretching, bodyweight workouts, and maintain a balanced diet to build long-term fitness habits.",
+    "category": "Fitness",
+    "author": "Keera",
+    "image": "https://example.com/images/fitness.jpg"
+  },
+  {
+    "title": "Introduction to Cyber Security",
+    "content": "Cyber security protects computers, networks, and personal data from unauthorized access, malware, phishing attacks, and other online threats.",
+    "category": "Cyber Security",
+    "author": "Keera",
+    "image": "https://example.com/images/cyber-security.jpg"
+  },
+  {
+    "title": "Introduction to Artificial Intelligence",
+    "content": "AI enables machines to learn, reason, and solve problems efficiently.",
+    "category": "Technology",
+    "author": "Keera",
+    "image": "https://example.com/images/ai.jpg"
+  },
+  {
+    "title": "Benefits of Daily Exercise",
+    "content": "Regular exercise improves heart health, strengthens muscles, and reduces stress.",
+    "category": "Health",
+    "author": "Keera",
+    "image": "https://example.com/images/exercise.jpg"
+  },
+  {
+    "title": "Top 5 Places to Visit in Tamil Nadu",
+    "content": "Explore beautiful temples, beaches, hill stations, and historical monuments across Tamil Nadu.",
+    "category": "Travel",
+    "author": "Keera",
+    "image": "https://example.com/images/tamilnadu.jpg"
+  },
+  {
+    "title": "How to Learn MERN Stack Effectively",
+    "content": "Master HTML, CSS, JavaScript, React, Node.js, Express.js, and MongoDB by building real-world projects.",
+    "category": "Education",
+    "author": "Keera",
+    "image": "https://example.com/images/mern.jpg"
+  },
+  {
+    "title": "Why SIP is a Smart Investment",
+    "content": "A Systematic Investment Plan helps you build wealth through disciplined monthly investments.",
+    "category": "Finance",
+    "author": "Keera",
+    "image": "https://example.com/images/sip.jpg"
+  },
+  {
+    "title": "Healthy Breakfast Ideas",
+    "content": "Start your day with nutritious meals like oats, fruits, eggs, and smoothies.",
+    "category": "Food",
+    "author": "Keera",
+    "image": "https://example.com/images/breakfast.jpg"
+  },
+  {
+    "title": "Importance of Team Sports",
+    "content": "Team sports develop communication, leadership, teamwork, and physical fitness.",
+    "category": "Sports",
+    "author": "Keera",
+    "image": "https://example.com/images/sports.jpg"
+  },
+  {
+    "title": "Time Management Tips for Students",
+    "content": "Plan your day, prioritize important tasks, avoid distractions, and review your progress regularly.",
+    "category": "Lifestyle",
+    "author": "Keera",
+    "image": "https://example.com/images/time-management.jpg"
+  }
+]
